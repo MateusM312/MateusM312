@@ -1,4 +1,11 @@
-## Hi there 👋
+## Olá 👋
+
+Meu nome é Mateus!
+
+Estou estudando Engenharia de Software no Unisenai
+Atualmente estou no 4° período 
+
+Contato -> mateusmendes2626@gmail.com
 
 <!--
 **MateusM312/MateusM312** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
